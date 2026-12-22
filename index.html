@@ -1,3 +1,245 @@
 <!doctype html>
-<html lang="pt"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bíblia de Jerusalém</title></head>
-<body><main><h1>Bíblia de Jerusalém</h1><p>Em breve.</p></main></body></html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bíblia de Jerusalém — o app</title>
+    <meta
+      name="description"
+      content="A Bíblia com notas e paralelos, a Liturgia das Horas e as leituras de cada dia. Sem anúncios, sem cadastro e sem conexão."
+    />
+    <meta name="theme-color" content="#FBF8ED" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1520" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="img/icono-192.png" sizes="192x192" type="image/png" />
+    <link rel="icon" href="img/icono-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/icono-180.png" />
+    <link rel="canonical" href="https://aruxo02.github.io/biblia-jerusalem/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:title" content="Bíblia de Jerusalém — o app" />
+    <meta
+      property="og:description"
+      content="A Bíblia com notas e paralelos, a Liturgia das Horas e as leituras de cada dia."
+    />
+    <meta property="og:url" content="https://aruxo02.github.io/biblia-jerusalem/" />
+    <meta property="og:image" content="https://aruxo02.github.io/biblia-jerusalem/img/grafico.png" />
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Pular para o conteúdo</a>
+    <header class="cabecera">
+      <div class="contenedor">
+        <a class="marca" href="./">
+          <img src="img/icono-192.png" alt="" width="36" height="36" />
+          Bíblia de Jerusalém
+        </a>
+        <nav class="menu" aria-label="Principal">
+          <a href="./" aria-current="page">Início</a>
+          <a href="ayuda.html">Ajuda</a>
+          <a href="privacidad.html">Privacidade</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="portada" aria-labelledby="titulo">
+        <div class="contenedor">
+          <div>
+            <img class="icono" src="img/icono-192.png" alt="" width="88" height="88" />
+            <h1 id="titulo">Bíblia de Jerusalém</h1>
+            <p class="entradilla">
+              A Bíblia com notas e paralelos, a Liturgia das Horas e as leituras de cada dia.
+              Para ler, rezar e preparar a Palavra. Em português, para o Brasil, Portugal e os
+              Estados Unidos.
+            </p>
+            <ul class="sellos" aria-label="Características">
+              <li>Grátis e sem anúncios</li>
+              <li>Sem cadastro</li>
+              <li>Funciona sem conexão</li>
+              <li>Para TalkBack e VoiceOver</li>
+            </ul>
+            <div class="tiendas">
+              <!-- Quando o app for publicado, troque cada <span> por um link:
+                   <a class="boton" href="https://play.google.com/store/apps/details?id=com.lopezotero.bibliajerusalem">
+                   e na App Store: https://apps.apple.com/app/id(Apple ID da ficha, quando existir) -->
+              <span class="boton pronto">
+                <span>Google Play<small>Em breve</small></span>
+              </span>
+              <span class="boton pronto">
+                <span>App Store<small>Em breve</small></span>
+              </span>
+            </div>
+          </div>
+          <img
+            class="movil"
+            src="img/capturas/01-inicio.webp"
+            width="430"
+            height="932"
+            alt="Tela inicial do app: data, celebração do dia, versículo do dia e acessos rápidos."
+          />
+        </div>
+      </section>
+
+      <section class="seccion alterna" aria-labelledby="que-hay">
+        <div class="contenedor">
+          <h2 id="que-hay">Tudo o que traz</h2>
+          <p class="texto">
+            Um só aplicativo para a Escritura, a oração da Igreja e o caminho de fé de cada dia.
+            Pensado para o Caminho Neocatecumenal e para qualquer pessoa que queira ler, rezar e
+            estudar a Palavra.
+          </p>
+          <div class="rejilla">
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">📖</span> A Bíblia</h3>
+              <ul>
+                <li>Os 73 livros, com notas de rodapé e referências paralelas.</li>
+                <li>Texto contínuo ou versículo por versículo, com a letra e o tamanho que você quiser.</li>
+                <li>Marcações em cores, notas e paralelos seus.</li>
+                <li>Busca em todo o texto, sem se preocupar com os acentos.</li>
+                <li>Introduções, mapas, cronologia, dinastias, calendário e medidas.</li>
+                <li>Compare evangelhos em tela dividida.</li>
+                <li>Vocabulário Bíblico, personagens, Padres da Igreja (Catena aurea) e o índice do Catecismo.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">☀︎</span> Liturgia</h3>
+              <ul>
+                <li>Liturgia das Horas completa, conforme o calendário do Brasil, de Portugal ou dos Estados Unidos.</li>
+                <li>Leituras da Missa de cada dia, com o salmo e o Evangelho; Lecionário e Missal.</li>
+                <li>Ofício, Laudes e Evangelho em uma única oração.</li>
+                <li>Calendário litúrgico, ano litúrgico e santoral.</li>
+                <li>Quando se lê na Missa? Escreva uma citação e você saberá.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">✦</span> Caminho Neocatecumenal</h3>
+              <ul>
+                <li>Preparar tema: a Celebração da Palavra, com a divisão das leituras.</li>
+                <li>Aviso no dia anterior à celebração.</li>
+                <li>Perscrutar a Palavra, com o seu registro.</li>
+                <li>Cantoral «Ressuscitou» com acordes, e Preparar a Eucaristia.</li>
+                <li>Responsável: a lista da comunidade e os grupos.</li>
+                <li>Diário espiritual com as suas ressonâncias.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">✝︎</span> Oração</h3>
+              <ul>
+                <li>Santo Rosário guiado, com os mistérios do dia.</li>
+                <li>Devocionário, Via-Sacra, novenas, Angelus e exame de consciência.</li>
+                <li>Seus defuntos, com aviso no aniversário de falecimento.</li>
+                <li>Lembre o dia do santo: avisa do santo de quem você quiser.</li>
+                <li>Lectio divina com o Evangelho do dia.</li>
+                <li>Experiências: como Deus agiu na vida de outras pessoas, contado sem nomes.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="capturas">
+        <div class="contenedor">
+          <h2 id="capturas">Veja como é</h2>
+          <ul class="galeria" tabindex="0" aria-label="Capturas do app; deslize para os lados para ver mais">
+            <li>
+              <figure>
+                <img src="img/capturas/02-biblia.webp" width="430" height="932" loading="lazy" alt="Leitor da Bíblia no prólogo do Evangelho segundo São João, com números de versículo e marcas de nota." />
+                <figcaption>O leitor da Bíblia</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/03-versiculo.webp" width="430" height="932" loading="lazy" alt="Ficha de João 1,14 com cores para marcar, ações e as notas da Bíblia." />
+                <figcaption>Notas e paralelos de cada versículo</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/04-laudes.webp" width="430" height="932" loading="lazy" alt="Laudes do domingo com o invitatório e o salmo 94(95)." />
+                <figcaption>Liturgia das Horas</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/05-lecturas.webp" width="430" height="932" loading="lazy" alt="Leituras da Missa do dia, com a primeira leitura de Isaías." />
+                <figcaption>Leituras do dia</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/06-rosario.webp" width="430" height="932" loading="lazy" alt="Santo Rosário guiado com o anel de contas e o primeiro mistério glorioso." />
+                <figcaption>Santo Rosário</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/07-comparar.webp" width="430" height="932" loading="lazy" alt="A vocação dos primeiros discípulos em Mateus em cima e em Marcos embaixo, em tela dividida." />
+                <figcaption>Compare evangelhos</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/08-mapa.webp" width="430" height="932" loading="lazy" alt="Mapa da Palestina no tempo de Jesus, com a Galileia, a Samaria e a Judeia." />
+                <figcaption>Mapas</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/09-utilidades.webp" width="430" height="932" loading="lazy" alt="Tela de Utilidades com as funções do app." />
+                <figcaption>Todas as funções</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="seccion alterna" aria-labelledby="tuya">
+        <div class="contenedor destacado">
+          <div>
+            <h2 id="tuya">Seu, e de mais ninguém</h2>
+            <p>
+              O app não tem anúncios, não pede conta nem cadastro e não tem ferramentas de
+              análise nem rastreadores. Suas marcações, notas, diário e avisos ficam salvos só no
+              seu aparelho. Só sai dele, sem o seu nome, o que você decidir publicar em
+              «Experiências» ou enviar em «Sugestões».
+            </p>
+            <p>
+              A Bíblia, a liturgia e as orações vêm dentro do app e funcionam sem conexão. A
+              internet é usada para as notícias, as Experiências e Sugestões, o texto do
+              Catecismo no site do Vaticano e o que depende das lojas.
+            </p>
+            <p>
+              Se o app ajuda você, pode apoiar a manutenção com uma assinatura opcional de 1, 2
+              ou 3 € por mês (ou o valor equivalente na sua moeda). Com ela, só deixa de aparecer
+              o aviso para compartilhar o app: todo o resto é igual para todos.
+            </p>
+            <p><a href="privacidad.html">Leia a política de privacidade</a></p>
+          </div>
+          <div>
+            <h2>Para todos</h2>
+            <p>
+              Com o TalkBack ou o VoiceOver ligado, a Bíblia é lida versículo por versículo e
+              cada um tem as suas ações: marcar, ver as notas, ver os paralelos e ouvir.
+            </p>
+            <p>
+              Oito estilos, com modo escuro, alto contraste e modo minimalista; letra grande,
+              leitura em voz alta e opção de tirar as animações.
+            </p>
+            <p><a href="ayuda.html">Ajuda e perguntas frequentes</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <p>Bíblia de Jerusalém · Um app de López Otero</p>
+        <nav aria-label="Rodapé">
+          <a href="ayuda.html">Ajuda</a>
+          <a href="privacidad.html">Privacidade</a>
+          <a href="mailto:moilopote@gmail.com">moilopote@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
