@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ficha para as lojas — Bíblia de Jerusalém</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="../img/icono-32.png" type="image/png" />
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <style>
+      .campo { margin: 18px 0; }
+      .campo label { font-weight: 600; }
+      .cuenta { float: right; color: var(--muted); font-size: .9rem; }
+      .fila-copiar { display: flex; gap: 8px; margin-top: 6px; align-items: flex-start; }
+      .fila-copiar input, .fila-copiar textarea { flex: 1; min-width: 0; font: inherit; font-size: .97rem; color: var(--text);
+        background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+      .fila-copiar textarea { resize: vertical; line-height: 1.5; }
+      .copiar { min-height: 44px; padding: 0 16px; border-radius: 12px; border: 0; background: var(--accent);
+        color: var(--on-accent); font: inherit; font-weight: 600; cursor: pointer; flex: 0 0 auto; }
+      .descargas { columns: 2 220px; padding-left: 1.2em; }
+      .nota { color: var(--muted); font-size: .95rem; }
+      .tabla th[scope=row] { width: 42%; font-weight: 600; background: var(--surface-alt); }
+      .aviso { border-left: 4px solid var(--accent); background: var(--surface); padding: 12px 16px; border-radius: 0 12px 12px 0; }
+      #copiado { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--text); color: var(--bg);
+        padding: 10px 18px; border-radius: 999px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+      #copiado.visible { opacity: 1; }
+    </style>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Pular para o conteúdo</a>
+    <header class="cabecera">
+      <div class="contenedor">
+        <a class="marca" href="../"><img src="../img/icono-192.png" alt="" width="36" height="36" />Bíblia de Jerusalém</a>
+        <nav class="menu" aria-label="Principal">
+          <a href="../">Início</a><a href="../ayuda.html">Ajuda</a><a href="../privacidad.html">Privacidade</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" class="pagina">
+      <div class="contenedor texto">
+        <h1>Ficha para as lojas</h1>
+        <p>Tudo o que o Google Play Console e o App Store Connect pedem, pronto para copiar. Cada texto respeita o limite de caracteres da loja. Idioma principal: português (Brasil); a mesma ficha serve para português (Portugal).</p>
+        <nav aria-label="Nesta página"><ul>
+          <li><a href="#enlaces">Links e dados</a></li>
+          <li><a href="#google">Google Play</a></li>
+          <li><a href="#apple">App Store</a></li>
+          <li><a href="#suscripciones">Assinaturas de apoio</a></li>
+          <li><a href="#antes">Antes de enviar o app</a></li>
+        </ul></nav>
+
+        <h2 id="enlaces">Links e dados</h2>
+        <div class="campo">
+          <label for="url-privacidad">Política de privacidade</label>
+          <div class="fila-copiar"><input id="url-privacidad" type="text" readonly value="https://aruxo02.github.io/biblia-jerusalem/privacidad.html"><button type="button" class="copiar" data-para="url-privacidad">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="url-ayuda">Suporte / ajuda</label>
+          <div class="fila-copiar"><input id="url-ayuda" type="text" readonly value="https://aruxo02.github.io/biblia-jerusalem/ayuda.html"><button type="button" class="copiar" data-para="url-ayuda">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="url-web">Site (marketing)</label>
+          <div class="fila-copiar"><input id="url-web" type="text" readonly value="https://aruxo02.github.io/biblia-jerusalem/"><button type="button" class="copiar" data-para="url-web">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="correo">E-mail de contato</label>
+          <div class="fila-copiar"><input id="correo" type="text" readonly value="moilopote@gmail.com"><button type="button" class="copiar" data-para="correo">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="nombre">Nome do app (nas duas lojas)</label><span class="cuenta">19 / 30</span>
+          <div class="fila-copiar"><input id="nombre" type="text" readonly value="Bíblia de Jerusalém"><button type="button" class="copiar" data-para="nombre">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="desarrollador">Desenvolvedor</label>
+          <div class="fila-copiar"><input id="desarrollador" type="text" readonly value="López Otero"><button type="button" class="copiar" data-para="desarrollador">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="paquete">Pacote (Android) e identificador (iOS)</label>
+          <div class="fila-copiar"><input id="paquete" type="text" readonly value="com.lopezotero.bibliajerusalem"><button type="button" class="copiar" data-para="paquete">Copiar</button></div>
+        </div>
+
+        <h2 id="google">Google Play</h2>
+        <h3>Ficha principal</h3>
+        <div class="campo">
+          <label for="gp-corta">Descrição breve</label><span class="cuenta">73 / 80</span>
+          <div class="fila-copiar"><input id="gp-corta" type="text" readonly value="A Bíblia com notas e paralelos, a Liturgia das Horas e as leituras do dia"><button type="button" class="copiar" data-para="gp-corta">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-larga">Descrição completa</label><span class="cuenta">2736 / 4000</span>
+          <div class="fila-copiar"><textarea id="gp-larga" readonly rows="14">A Bíblia de Jerusalém reúne num só aplicativo a Sagrada Escritura com as suas notas e referências, a oração da Igreja e as leituras de cada dia. Pensada para o Caminho Neocatecumenal e para quem quiser ler, rezar e estudar a Palavra. Em português, com os calendários do Brasil, de Portugal e dos Estados Unidos.
+
+A BÍBLIA
+• Os 73 livros, com notas de rodapé e referências paralelas.
+• Leitura confortável: texto contínuo ou versículo por versículo, com a letra e o tamanho que você preferir.
+• Marque versículos com cores, escreva notas e ligue passagens com os seus próprios paralelos.
+• Busca em todo o texto, sem se preocupar com os acentos.
+• Introduções, mapas, cronologia, dinastias, calendário e medidas.
+• Compare o mesmo episódio em dois evangelhos, em tela dividida.
+• Sinopse, personagens da Bíblia, Vocabulário Bíblico, Padres da Igreja (Catena aurea) e Catecismo.
+
+LITURGIA
+• Liturgia das Horas completa: Ofício das Leituras, Laudes, Hora Média, Vésperas e Completas.
+• Leituras da Missa de cada dia, Lecionário e Missal (texto do Missal Romano de Portugal).
+• Ofício, Laudes e Evangelho em uma única oração.
+• Calendário litúrgico, santoral e santos padroeiros.
+• Quando se lê na Missa? Escreva uma citação e veja os próximos dias.
+
+CAMINHO NEOCATECUMENAL
+• Preparar tema para a Celebração da Palavra, com a divisão das leituras e aviso no dia anterior.
+• Perscrutar a Palavra, com o seu registro, e preparação com notas de voz.
+• Cantoral «Ressuscitou» com acordes e Preparar a Eucaristia.
+• Responsável: a lista da comunidade e os grupos.
+• Diário espiritual.
+
+ORAÇÃO
+• Santo Rosário guiado, com os mistérios do dia.
+• Devocionário, Via-Sacra, novenas, Angelus / Regina Coeli e exame de consciência.
+• Oração pelos defuntos, com aviso no aniversário.
+• Lembre o dia do santo de quem você quiser.
+• Lectio divina com o Evangelho do dia.
+• Experiências: como Deus agiu na vida de outras pessoas, contado sem nomes e revisado antes de publicar.
+
+E MAIS
+• Ouça a Bíblia e a liturgia em voz alta.
+• Widget com o versículo do dia (Android).
+• Planos de leitura, Evangelho ao acaso e o jogo «Quem é quem?».
+• Notícias do Vaticano.
+• Oito estilos, modo escuro e modo minimalista.
+
+PARA TODOS
+• Feita para TalkBack e VoiceOver: a Bíblia lida versículo por versículo, com ações para marcar, ver notas e paralelos ou ouvir.
+• Alto contraste, letra grande e opção de tirar as animações.
+
+SUA
+• Grátis, sem anúncios, sem cadastro e sem rastreadores. Suas marcações e notas ficam no seu aparelho.
+• Assinatura mensal opcional para apoiar a manutenção; ela só tira o aviso para compartilhar o app.
+• A Bíblia, a liturgia e as orações funcionam sem conexão; notícias, Experiências, Sugestões e o texto do Catecismo precisam de internet.</textarea><button type="button" class="copiar" data-para="gp-larga">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-novidades">Novidades da versão (notas da versão)</label><span class="cuenta">330 / 500</span>
+          <div class="fila-copiar"><textarea id="gp-novidades" readonly rows="8">Primeira versão da Bíblia de Jerusalém em português:
+• A Bíblia com notas e paralelos.
+• Liturgia das Horas, leituras, Lecionário e Missal.
+• Calendários do Brasil, de Portugal e dos Estados Unidos.
+• Rosário, orações, santoral e Cantoral «Ressuscitou».
+• Experiências e Sugestões.
+• Feita para TalkBack e VoiceOver, sem anúncios.</textarea><button type="button" class="copiar" data-para="gp-novidades">Copiar</button></div>
+        </div>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: categoria e imagens"><table class="tabla"><tbody><tr><th scope="row">Tipo / categoria</th><td>App · Livros e referências</td></tr><tr><th scope="row">Ícone</th><td><a href="google-play/icono-512.png" download>icono-512.png</a> (512 × 512)</td></tr><tr><th scope="row">Recurso gráfico</th><td><a href="google-play/grafico-destacado-1024x500.png" download>grafico-destacado-1024x500.png</a> (1024 × 500)</td></tr></tbody></table></div>
+        <h3>Capturas do telefone (1080 × 1920)</h3><p class="nota">Envie de 2 a 8. Estão em ordem: a primeira é a que mais aparece.</p><ul class="descargas"><li><a href="google-play/capturas/01-inicio.png" download>01-inicio.png</a></li><li><a href="google-play/capturas/02-biblia.png" download>02-biblia.png</a></li><li><a href="google-play/capturas/03-versiculo.png" download>03-versiculo.png</a></li><li><a href="google-play/capturas/04-laudes.png" download>04-laudes.png</a></li><li><a href="google-play/capturas/05-lecturas.png" download>05-lecturas.png</a></li><li><a href="google-play/capturas/06-rosario.png" download>06-rosario.png</a></li><li><a href="google-play/capturas/07-comparar.png" download>07-comparar.png</a></li><li><a href="google-play/capturas/08-mapa.png" download>08-mapa.png</a></li><li><a href="google-play/capturas/09-utilidades.png" download>09-utilidades.png</a></li></ul>
+
+        <h3>Conteúdo do app</h3>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: conteúdo do app"><table class="tabla"><tbody><tr><th scope="row">Política de privacidade</th><td>O endereço acima.</td></tr><tr><th scope="row">Anúncios</th><td>Não, o app não contém anúncios.</td></tr><tr><th scope="row">Acesso ao app</th><td>Tudo está disponível sem restrições (não há login).</td></tr><tr><th scope="row">Classificação de conteúdo</th><td>Categoria «Referência, notícias ou educação». «Não» a violência, sexo, linguagem, drogas, jogos de azar e compartilhamento de localização. <strong>«Os usuários podem interagir ou trocar conteúdo?»: Sim</strong> (Experiências: textos que outras pessoas veem, revisados antes; não há chat). <strong>«O app permite que os usuários comprem produtos digitais?»: Sim</strong> (as assinaturas de apoio são compras no app pelo Faturamento do Google Play). A classificação pode mostrar «Os usuários interagem» e «Compras no app».</td></tr><tr><th scope="row">Público-alvo</th><td>13 anos ou mais (13-15, 16-17 e 18 ou mais). Se incluir menores de 13, o Google aplica o programa para Famílias, com mais requisitos.</td></tr><tr><th scope="row">É um app de notícias?</th><td>Não: tem uma seção de notícias, mas não é a função principal.</td></tr><tr><th scope="row">Apps governamentais, financeiros, de saúde</th><td>Não / Nenhum.</td></tr><tr><th scope="row">Permissões especiais</th><td>Não usa localização, SMS, chamadas nem acesso a todos os arquivos. Alarmes exatos: <code>SCHEDULE_EXACT_ALARM</code>, concedida pelo usuário (não <code>USE_EXACT_ALARM</code>). O microfone é pedido ao tocar em gravar. O serviço em primeiro plano do sino é declarado <a href="#primer-plano">abaixo</a>.</td></tr></tbody></table></div>
+
+        <h3>Segurança dos dados</h3>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: segurança dos dados"><table class="tabla"><tbody><tr><th scope="row">O app coleta ou compartilha dados de usuário?</th><td><strong>Sim</strong> (coleta; não compartilha: a Cloudflare é um prestador que trata os dados por conta do desenvolvedor).</td></tr><tr><th scope="row">Dados criptografados em trânsito?</th><td>Sim (HTTPS).</td></tr><tr><th scope="row">Criação de contas</th><td>O app não permite criar contas.</td></tr><tr><th scope="row">Há forma de pedir a exclusão?</th><td>Sim: «Minhas experiências» e «Minhas sugestões» → «Excluir», e por e-mail. URL: a política de privacidade.</td></tr><tr><th scope="row">Atividade no app → Outro conteúdo gerado pelo usuário</th><td>Texto das experiências, motivo escrito de uma denúncia, texto e categoria das sugestões. Coletado; não compartilhado; não efêmero; opcional; finalidade: funcionalidade do app.</td></tr><tr><th scope="row">Atividade no app → Interações no app</th><td>«Me ajudou» e denúncias. Coletado; não compartilhado; não efêmero; opcional; funcionalidade do app.</td></tr><tr><th scope="row">Dispositivo ou outros IDs</th><td>Identificador aleatório do aparelho. Coletado; não compartilhado; não efêmero; opcional; funcionalidade do app e prevenção de fraudes, segurança e conformidade.</td></tr><tr><th scope="row">Informações e desempenho do app → Diagnóstico</th><td>Versão do app, sistema e modelo, só se a caixa ficar marcada ao enviar uma sugestão. Coletado; não compartilhado; não efêmero; opcional; finalidade: análise (diagnosticar erros).</td></tr><tr><th scope="row">Não marcar</th><td>Áudio (as notas de voz não saem do aparelho), arquivos, contatos, localização, informações pessoais, finanças. Se o Google pedir, pode-se acrescentar «Crenças religiosas», com as mesmas respostas das experiências.</td></tr></tbody></table></div>
+
+        <h3 id="primer-plano">Serviço em primeiro plano: o sino do silêncio</h3>
+        <p>Em Conteúdo do app → Permissões de serviços em primeiro plano. Tipo: <strong>Uso especial</strong> (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>). Os textos vão em inglês.</p>
+        <div class="campo">
+          <label for="gp-fgs-desc">Descrição do uso</label>
+          <div class="fila-copiar"><textarea id="gp-fgs-desc" readonly rows="6">Prayer silence timer. During the Liturgy of the Hours (Office of Readings + Lauds + Gospel) and Lectio Divina the user chooses a silence of 5, 10, 15 or 30 minutes; a bell rings at the end. When the user hasn&#x27;t granted &quot;Alarms &amp; reminders&quot;, a foreground service runs only during that silence, with an ongoing notification that shows the time left and a Stop button, and stops itself when the bell rings. With the permission, an alarm clock is used instead and no service runs.</textarea><button type="button" class="copiar" data-para="gp-fgs-desc">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-fgs-impacto">O que acontece se atrasar ou for interrompido</label>
+          <div class="fila-copiar"><textarea id="gp-fgs-impacto" readonly rows="3">The bell would ring late or not at all with the screen off (Doze defers inexact alarms by many minutes), so the user, praying with the screen off, wouldn&#x27;t know the silence has ended.</textarea><button type="button" class="copiar" data-para="gp-fgs-impacto">Copiar</button></div>
+        </div>
+        <p class="nota"><strong>Falta o vídeo:</strong> o Play pede um vídeo (YouTube não listado) deste app: num Android 14 sem «Alarmes e lembretes», começar um silêncio em «Ofício, Laudes e Evangelho», mostrar o aviso fixo com «Parar» e o sino no final. O vídeo da versão em espanhol mostra o outro app.</p>
+
+        <h2 id="apple">App Store</h2>
+        <h3>Informações do app</h3>
+        <div class="campo">
+          <label for="as-subtitulo">Subtítulo</label><span class="cuenta">24 / 30</span>
+          <div class="fila-copiar"><input id="as-subtitulo" type="text" readonly value="Bíblia, Horas e leituras"><button type="button" class="copiar" data-para="as-subtitulo">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-promo">Texto promocional</label><span class="cuenta">140 / 170</span>
+          <div class="fila-copiar"><textarea id="as-promo" readonly rows="3">Leia a Bíblia com notas e paralelos, reze a Liturgia das Horas e prepare a Celebração da Palavra. Em português, sem anúncios e sem cadastro.</textarea><button type="button" class="copiar" data-para="as-promo">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-desc">Descrição</label><span class="cuenta">2866 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-desc" readonly rows="14">A Bíblia de Jerusalém reúne num só aplicativo a Sagrada Escritura com as suas notas e referências, a oração da Igreja e as leituras de cada dia. Pensada para o Caminho Neocatecumenal e para quem quiser ler, rezar e estudar a Palavra. Em português, com os calendários do Brasil, de Portugal e dos Estados Unidos.
+
+A BÍBLIA
+• Os 73 livros, com notas de rodapé e referências paralelas.
+• Leitura confortável: texto contínuo ou versículo por versículo, com a letra e o tamanho que você preferir.
+• Marque versículos com cores, escreva notas e ligue passagens com os seus próprios paralelos.
+• Busca em todo o texto, sem se preocupar com os acentos.
+• Introduções, mapas, cronologia, dinastias, calendário e medidas.
+• Compare o mesmo episódio em dois evangelhos, em tela dividida.
+• Sinopse, personagens da Bíblia, Vocabulário Bíblico, Padres da Igreja (Catena aurea) e Catecismo.
+
+LITURGIA
+• Liturgia das Horas completa: Ofício das Leituras, Laudes, Hora Média, Vésperas e Completas.
+• Leituras da Missa de cada dia, Lecionário e Missal (texto do Missal Romano de Portugal).
+• Ofício, Laudes e Evangelho em uma única oração.
+• Calendário litúrgico, santoral e santos padroeiros.
+• Quando se lê na Missa? Escreva uma citação e veja os próximos dias.
+
+CAMINHO NEOCATECUMENAL
+• Preparar tema para a Celebração da Palavra, com a divisão das leituras e aviso no dia anterior.
+• Perscrutar a Palavra, com o seu registro, e preparação com notas de voz.
+• Cantoral «Ressuscitou» com acordes e Preparar a Eucaristia.
+• Responsável: a lista da comunidade e os grupos.
+• Diário espiritual.
+
+ORAÇÃO
+• Santo Rosário guiado, com os mistérios do dia.
+• Devocionário, Via-Sacra, novenas, Angelus / Regina Coeli e exame de consciência.
+• Oração pelos defuntos, com aviso no aniversário.
+• Lembre o dia do santo de quem você quiser.
+• Lectio divina com o Evangelho do dia.
+• Experiências: como Deus agiu na vida de outras pessoas, contado sem nomes e revisado antes de publicar.
+
+E MAIS
+• Ouça a Bíblia e a liturgia em voz alta.
+• Planos de leitura, Evangelho ao acaso e o jogo «Quem é quem?».
+• Notícias do Vaticano.
+• Oito estilos, modo escuro e modo minimalista.
+
+PARA TODOS
+• Feita para TalkBack e VoiceOver: a Bíblia lida versículo por versículo, com ações para marcar, ver notas e paralelos ou ouvir.
+• Alto contraste, letra grande e opção de tirar as animações.
+
+SUA
+• Grátis, sem anúncios, sem cadastro e sem rastreadores. Suas marcações e notas ficam no seu aparelho.
+• Assinatura mensal opcional para apoiar a manutenção; ela só tira o aviso para compartilhar o app.
+• A Bíblia, a liturgia e as orações funcionam sem conexão; notícias, Experiências, Sugestões e o texto do Catecismo precisam de internet.
+
+Termos de uso (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Política de privacidade: https://aruxo02.github.io/biblia-jerusalem/privacidad.html</textarea><button type="button" class="copiar" data-para="as-desc">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-claves">Palavras-chave (separadas por vírgulas, sem espaços)</label><span class="cuenta">96 / 100</span>
+          <div class="fila-copiar"><input id="as-claves" type="text" readonly value="liturgia,horas,laudes,vésperas,breviário,evangelho,leituras,missa,rosário,santos,oração,católica"><button type="button" class="copiar" data-para="as-claves">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-novidades">Novidades desta versão (o App Store Connect só pede a partir da segunda)</label><span class="cuenta">330 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-novidades" readonly rows="8">Primeira versão da Bíblia de Jerusalém em português:
+• A Bíblia com notas e paralelos.
+• Liturgia das Horas, leituras, Lecionário e Missal.
+• Calendários do Brasil, de Portugal e dos Estados Unidos.
+• Rosário, orações, santoral e Cantoral «Ressuscitou».
+• Experiências e Sugestões.
+• Feita para TalkBack e VoiceOver, sem anúncios.</textarea><button type="button" class="copiar" data-para="as-novidades">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-copyright">Copyright</label>
+          <div class="fila-copiar"><input id="as-copyright" type="text" readonly value="2026 López Otero"><button type="button" class="copiar" data-para="as-copyright">Copiar</button></div>
+        </div>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="App Store: categorias e questionários"><table class="tabla"><tbody><tr><th scope="row">Categoria principal</th><td>Referência</td></tr><tr><th scope="row">Categoria secundária</th><td>Livros</td></tr><tr><th scope="row">Classificação etária</th><td>«Nenhum» / «Não» a violência, sexo, linguagem, drogas e jogos. <strong>Conteúdo gerado por usuários: Sim.</strong> Acesso irrestrito à web: Não (o navegador só abre links das notícias, do Catecismo e das fontes).</td></tr><tr><th scope="row">Privacidade do app</th><td><strong>Sim, coletamos dados.</strong> «Dados não vinculados a você»: Conteúdo do usuário (Outro conteúdo do usuário; Atendimento ao cliente), Identificadores (ID do dispositivo), Dados de uso (Interação com o produto) e Diagnóstico (Outros dados de diagnóstico). Finalidade de todos: funcionalidade do app. Nenhum é usado para rastrear.</td></tr><tr><th scope="row">Criptografia (exportação)</th><td>Só o HTTPS do sistema: isento. O app já declara (ITSAppUsesNonExemptEncryption = NO).</td></tr></tbody></table></div>
+        <div class="campo">
+          <label for="as-revision">Informações para a revisão (notas, em inglês)</label><span class="cuenta">530 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-revision" readonly rows="6">No sign-in or demo account is needed. Bible, Liturgy of the Hours and daily readings ship inside the app and work offline. &quot;Experiências&quot; (Utilities &gt; Others): anonymous faith testimonies; every one is reviewed by the developer before publication, users can report them, three reports hide one automatically, and the developer can block the author&#x27;s device; users delete their own in &quot;Minhas experiências&quot;. &quot;Sugestões&quot; sends private feedback to the developer; optionally app version and device model. Contact: moilopote@gmail.com.</textarea><button type="button" class="copiar" data-para="as-revision">Copiar</button></div>
+        </div>
+        <h3>Capturas de iPhone 6,9″ (1290 × 2796)</h3><p class="nota">A Apple reduz para os iPhones menores.</p><ul class="descargas"><li><a href="app-store/iphone-6.9/01-inicio.png" download>01-inicio.png</a></li><li><a href="app-store/iphone-6.9/02-biblia.png" download>02-biblia.png</a></li><li><a href="app-store/iphone-6.9/03-versiculo.png" download>03-versiculo.png</a></li><li><a href="app-store/iphone-6.9/04-laudes.png" download>04-laudes.png</a></li><li><a href="app-store/iphone-6.9/05-lecturas.png" download>05-lecturas.png</a></li><li><a href="app-store/iphone-6.9/06-rosario.png" download>06-rosario.png</a></li><li><a href="app-store/iphone-6.9/07-comparar.png" download>07-comparar.png</a></li><li><a href="app-store/iphone-6.9/08-mapa.png" download>08-mapa.png</a></li><li><a href="app-store/iphone-6.9/09-utilidades.png" download>09-utilidades.png</a></li></ul>
+        <h3>Capturas de iPad 13″ (2064 × 2752)</h3><p class="nota">Obrigatórias porque o app funciona no iPad.</p><ul class="descargas"><li><a href="app-store/ipad-13/01-inicio.png" download>01-inicio.png</a></li><li><a href="app-store/ipad-13/02-biblia.png" download>02-biblia.png</a></li><li><a href="app-store/ipad-13/03-versiculo.png" download>03-versiculo.png</a></li><li><a href="app-store/ipad-13/04-laudes.png" download>04-laudes.png</a></li><li><a href="app-store/ipad-13/05-lecturas.png" download>05-lecturas.png</a></li><li><a href="app-store/ipad-13/06-rosario.png" download>06-rosario.png</a></li><li><a href="app-store/ipad-13/07-comparar.png" download>07-comparar.png</a></li><li><a href="app-store/ipad-13/08-mapa.png" download>08-mapa.png</a></li><li><a href="app-store/ipad-13/09-utilidades.png" download>09-utilidades.png</a></li></ul>
+
+        <h2 id="suscripciones">Assinaturas de apoio</h2>
+        <p>O app oferece três assinaturas mensais em <em>Ajustes → Apoie a manutenção</em>. É preciso criá-las em cada loja com <strong>exatamente estes identificadores</strong> (são diferentes dos da versão em espanhol).</p>
+        <h3>1. Apoio mensal básico</h3>
+        <div class="campo">
+          <label for="sku-1">Identificador do produto (igual nas duas lojas)</label>
+          <div class="fila-copiar"><input id="sku-1" type="text" readonly value="apoio_mensal_1"><button type="button" class="copiar" data-para="sku-1">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="nombre-1">Nome visível</label><span class="cuenta">19 / 30</span>
+          <div class="fila-copiar"><input id="nombre-1" type="text" readonly value="Apoio mensal básico"><button type="button" class="copiar" data-para="nombre-1">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-1">Descrição</label><span class="cuenta">26 / 45</span>
+          <div class="fila-copiar"><input id="desc-1" type="text" readonly value="Uma pequena ajuda que soma"><button type="button" class="copiar" data-para="desc-1">Copiar</button></div>
+        </div>
+        <p class="nota">Preço de referência: 1 € por mês (ou o nível mais próximo, 0,99 €, na App Store). Para o Brasil e os Estados Unidos, confira o valor que a loja propõe.</p>
+        <h3>2. Apoio mensal</h3>
+        <div class="campo">
+          <label for="sku-2">Identificador do produto (igual nas duas lojas)</label>
+          <div class="fila-copiar"><input id="sku-2" type="text" readonly value="apoio_mensal_2"><button type="button" class="copiar" data-para="sku-2">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="nombre-2">Nome visível</label><span class="cuenta">12 / 30</span>
+          <div class="fila-copiar"><input id="nombre-2" type="text" readonly value="Apoio mensal"><button type="button" class="copiar" data-para="nombre-2">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-2">Descrição</label><span class="cuenta">31 / 45</span>
+          <div class="fila-copiar"><input id="desc-2" type="text" readonly value="Para continuar melhorando o app"><button type="button" class="copiar" data-para="desc-2">Copiar</button></div>
+        </div>
+        <p class="nota">Preço de referência: 2 € por mês (ou o nível mais próximo, 1,99 €, na App Store). Para o Brasil e os Estados Unidos, confira o valor que a loja propõe.</p>
+        <h3>3. Apoio mensal generoso</h3>
+        <div class="campo">
+          <label for="sku-3">Identificador do produto (igual nas duas lojas)</label>
+          <div class="fila-copiar"><input id="sku-3" type="text" readonly value="apoio_mensal_3"><button type="button" class="copiar" data-para="sku-3">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="nombre-3">Nome visível</label><span class="cuenta">21 / 30</span>
+          <div class="fila-copiar"><input id="nombre-3" type="text" readonly value="Apoio mensal generoso"><button type="button" class="copiar" data-para="nombre-3">Copiar</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-3">Descrição</label><span class="cuenta">34 / 45</span>
+          <div class="fila-copiar"><input id="desc-3" type="text" readonly value="Para que o app chegue a mais gente"><button type="button" class="copiar" data-para="desc-3">Copiar</button></div>
+        </div>
+        <p class="nota">Preço de referência: 3 € por mês (ou o nível mais próximo, 2,99 €, na App Store). Para o Brasil e os Estados Unidos, confira o valor que a loja propõe.</p>
+
+        <h3>Google Play Console</h3>
+        <ol>
+          <li>Configure o <strong>perfil de pagamentos</strong>.</li>
+          <li>Envie antes uma versão do app para uma faixa de teste (o primeiro .aab é enviado à mão).</li>
+          <li>Monetizar → Produtos → <strong>Assinaturas</strong>: crie uma para cada identificador, com um <strong>plano base</strong> mensal de renovação automática, sem ofertas nem teste grátis, e ative-o.</li>
+          <li>Para testar sem pagar: Configuração → Teste de licença → adicione o seu e-mail.</li>
+        </ol>
+        <h3>App Store Connect</h3>
+        <ol>
+          <li>Assine o acordo de <strong>apps pagos</strong>, com os dados bancários e fiscais.</li>
+          <li>Seu app → Monetização → <strong>Assinaturas</strong> → crie o grupo <strong>Apoio</strong> com as três (duração de 1 mês), nome e descrição em português. O nível de 3 € fica no topo.</li>
+          <li>Cada assinatura pede uma captura da tela de compra (no iPhone, em Ajustes → Apoie a manutenção).</li>
+          <li>Na primeira vez, as assinaturas vão para revisão junto com a versão do app.</li>
+        </ol>
+        <div class="aviso"><p><strong>Atenção com a Apple:</strong> a diretriz 3.1.2 pede que a assinatura dê algo em troca. Esta tira o aviso fixo do Início que convida a compartilhar o app: explique isso na nota e anexe uma captura do Início com o aviso e outra da tela de apoio. Se mesmo assim for recusada, a alternativa são compras únicas («gorjetas»), o que exigiria mudar o app.</p></div>
+        <div class="campo">
+          <label for="nota-revision">Nota para a revisão da Apple (assinaturas, em inglês)</label>
+          <div class="fila-copiar"><textarea id="nota-revision" readonly rows="4">The subscriptions in the &quot;Apoio&quot; group support the app&#x27;s maintenance (updates, fixes and new texts). Subscribing removes the Home banner that asks to share the app on WhatsApp, Facebook or Instagram, which appears on the first three days of use each week and cannot be dismissed. All other content is free for everyone. They are in Ajustes &gt; Apoie a manutenção. No account is needed.</textarea><button type="button" class="copiar" data-para="nota-revision">Copiar</button></div>
+        </div>
+
+        <h2 id="antes">Antes de enviar o app</h2>
+        <div class="aviso">
+          <ul>
+            <li><strong>O Google Play pede um .aab assinado</strong> com uma chave de upload própria (não o APK de teste).</li>
+            <li>Contas pessoais novas do Google Play precisam antes de um <strong>teste fechado com 12 pessoas durante 14 dias</strong>.</li>
+            <li>Para iOS é preciso a conta Apple Developer e compilar com o EAS Build ou num Mac.</li>
+            <li>Quando o app for publicado, troque os botões «Em breve» do <code>index.html</code> pelos links das lojas.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <div id="copiado" role="status" aria-live="polite"></div>
+    <footer class="pie"><div class="contenedor"><p>Bíblia de Jerusalém · Um app de López Otero</p></div></footer>
+    <script>
+      const aviso = document.getElementById('copiado');
+      let t;
+      document.querySelectorAll('.copiar').forEach((b) => {
+        const campo = document.getElementById(b.dataset.para);
+        const etiqueta = document.querySelector('label[for="' + b.dataset.para + '"]').textContent;
+        b.setAttribute('aria-label', 'Copiar: ' + etiqueta);
+        b.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(campo.value);
+          } catch (e) {
+            campo.select();
+            document.execCommand('copy');
+          }
+          aviso.textContent = 'Copiado: ' + etiqueta;
+          aviso.classList.add('visible');
+          clearTimeout(t);
+          t = setTimeout(() => aviso.classList.remove('visible'), 1800);
+        });
+      });
+    </script>
+  </body>
+</html>
